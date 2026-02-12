@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/hello_class.dir/hello_class.cpp.o -o hello_class 

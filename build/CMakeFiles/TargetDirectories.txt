@@ -1,0 +1,3 @@
+/home/hxxxd/Hotpot_Exam/build/CMakeFiles/hello_class.dir
+/home/hxxxd/Hotpot_Exam/build/CMakeFiles/edit_cache.dir
+/home/hxxxd/Hotpot_Exam/build/CMakeFiles/rebuild_cache.dir
